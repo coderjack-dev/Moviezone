@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Zone</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+        }
+
+        body {
+            background: linear-gradient(rgb(51, 1, 1));
+        }
+
+        .nav {
+            background-color: black;
+            height: 10vh;
+        }
+        .logo{
+            color: rgb(255, 255, 255);
+            font-size: 28px;
+            display: flex;
+        }
+
+        .nav ul {
+            display: flex;
+            gap: 25px;
+            justify-content: end;
+        }
+
+        .nav ul li {
+            color: white;
+            list-style: none;
+            display: inline-block;
+            font-size: 20px;
+        }
+
+        .nav ul li a {
+            text-decoration: none;
+            color: white;
+        }
+        #signin{
+            height: 3vh;
+            width: 15vh;
+            font-size: 14.3px;
+            margin-top: -3px;
+            background-color: white;
+            color: black;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            border-radius: 8px;
+        }
+        #login{
+            font-size: medium;
+        }
+        .btn{
+            position: relative;
+            right: 2vh;
+            height: 3.5vh;
+            width: 10vh;
+            margin-top: -3px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            border-radius: 8px;
+        }
+        
+    </style>
+</head>
+
+<body>
+    <div class="nav">
+        <div class="logo">MovieZone</div>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Movies</a></li>
+            <li><a href="#">Cartoons</a></li>
+            <li><select name="Sign in" id="signin">
+                    <option value="sign in">Sign in</option>
+                    <option value="Sign in as streming">As streamer</option>
+                    <option value="sign in as uploading">As uploader</option>
+                </select></li>
+             <li><a href="index.jpeg"><button class="btn">Download</button></a></li>
+        </ul>
+    </div>
+</body>
+</html>
